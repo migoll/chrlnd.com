@@ -51,6 +51,40 @@ export const WORK: Project[] = [
     ],
   },
   {
+    slug: "ws-technicals",
+    name: "WS Technicals",
+    year: "2026",
+    kind: "Website",
+    summary:
+      "A multilingual website for a Danish battery engineering company, built around an editor-managed product catalogue and content platform.",
+    role: "Full-stack engineering",
+    stack: "Next.js, Payload CMS, TypeScript",
+    links: [{ label: "wstech.dk", href: "https://wstech.dk" }],
+    notes: [
+      "Engineered the complete frontend from supplied visual designs, and built the backend and CMS.",
+      "Structured editable product, development and production pages, with English and German localisation.",
+      "Implemented responsive layouts, enquiry flows, and the scroll-driven battery views from supplied renders.",
+    ],
+    cover: {
+      src: "/work/wstech-home.jpg",
+      alt: "WS Technicals homepage introducing custom battery packs",
+    },
+    tiles: [
+      {
+        type: "image",
+        src: "/work/wstech-battery.jpg",
+        alt: "Scroll-driven exploded battery view with component descriptions",
+        caption: "Scroll-driven product interaction",
+      },
+      {
+        type: "image",
+        src: "/work/wstech-de.jpg",
+        alt: "German-language WS Technicals development page",
+        caption: "Localised CMS content",
+      },
+    ],
+  },
+  {
     slug: "pulp",
     name: "Pulp",
     year: "2026",
