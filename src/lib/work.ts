@@ -66,7 +66,7 @@ export const WORK: Project[] = [
       "Implemented responsive layouts, enquiry flows, and the scroll-driven battery views from supplied renders.",
     ],
     cover: {
-      src: "/work/wstech-home.jpg",
+      src: "/work/wstech-hero.jpg",
       alt: "WS Technicals homepage introducing custom battery packs",
     },
     tiles: [
@@ -87,7 +87,7 @@ export const WORK: Project[] = [
   {
     slug: "pulp",
     name: "Pulp",
-    year: "2026",
+    year: "2025",
     kind: "macOS + web",
     summary:
       "Drop an image in, get a smaller one out. A native Mac app, plus a version that runs in the browser.",
